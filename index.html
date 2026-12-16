@@ -6,138 +6,168 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Diamantes Mitsuri</title>
 <style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #fff5fa;
-  color: #633d55;
-}
-header {
-  background: linear-gradient(135deg,#f7b8d5,#dfb8f5);
-  padding: 35px 15px;
-  text-align: center;
-  color: white;
-}
-header h1 { font-size: 30px; margin: 0; }
-header p { margin-bottom: 0; }
-main {
-  max-width: 650px;
-  margin: auto;
-  padding: 20px;
-}
-h2 { color: #c56b9e; }
-.products {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-.product {
-  background: white;
-  border: 1px solid #f3d2e4;
-  border-radius: 15px;
-  padding: 18px 10px;
-  text-align: center;
-}
-.product .gem { font-size: 27px; }
-.product h3 { margin: 8px 0; }
-.price { color: #c45d96; font-weight: bold; }
-button {
-  background: #df8fbb;
-  color: white;
-  border: none;
-  padding: 13px;
-  border-radius: 12px;
-  font-weight: bold;
-  cursor: pointer;
-  width: 100%;
-}
-input {
-  width: 100%;
-  padding: 14px;
-  border: 1px solid #e9bfd6;
-  border-radius: 10px;
-  margin: 10px 0 15px;
-  font-size: 16px;
-}
-.note {
-  background: white;
-  border-radius: 12px;
-  padding: 15px;
-  margin-top: 20px;
-  text-align: center;
-}
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #a77b98;
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fff4f9;color:#68445c}
+header{background:linear-gradient(135deg,#f5b5d3,#d9b5ed);padding:35px 15px;text-align:center;color:white}
+header h1{font-size:29px;margin:0}
+header p{margin-bottom:0}
+main{max-width:650px;margin:auto;padding:18px}
+h2{color:#c66c9e}
+.intro{text-align:center;margin:22px 0}
+.category{background:white;padding:17px;border-radius:17px;margin:20px 0;box-shadow:0 3px 12px #eacddd}
+.category h2{margin-top:0}
+.description{font-size:13px;color:#99758e;line-height:1.5}
+.products{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.product{border:1px solid #f1d4e4;border-radius:13px;padding:14px 8px;text-align:center;background:#fffafd}
+.gem{font-size:26px}
+.product h3{font-size:15px;margin:7px 0}
+.price{font-weight:bold;color:#c45c96;font-size:17px;margin:8px 0}
+.buy{font-size:12px;padding:10px}
+form{background:white;border-radius:17px;padding:20px;margin-top:22px}
+input{width:100%;padding:13px;border:1px solid #e9bfd6;border-radius:10px;margin:10px 0 15px;font-size:16px}
+button{background:#dc8bb8;color:white;border:0;border-radius:10px;padding:12px;font-weight:bold;cursor:pointer}
+footer{text-align:center;padding:25px;color:#a77b98;font-size:13px}
 </style>
 </head>
 <body>
 
 <header>
-  <h1>🎀 Diamantes Mitsuri 🎀</h1>
-  <p>Tu lugar favorito para recargar Free Fire</p>
+<h1>🎀 DIAMANTES MITSURI 🎀</h1>
+<p>Tu tienda de confianza 💗</p>
 </header>
 
 <main>
-  <h2>💎 Elegí tus diamantes</h2>
-  <div class="products">
+<div class="intro">
+<h2>💎 Catálogo de diamantes</h2>
+<p>Elegí la categoría que quieras comprar.</p>
+</div>
 
-    <div class="product">
-      <div class="gem">💎</div>
-      <h3>110 diamantes</h3>
-      <p class="price">$1.350</p>
-    </div>
+<section class="category">
+<h2>🌸 DIAMANTES DE OFERTA</h2>
+<p class="description">
+Una sola recarga por ID. Enviá tu ID para verificar
+si tu cuenta aplica a la oferta antes de pagar.
+</p>
+<div class="products">
 
-    <div class="product">
-      <div class="gem">💎</div>
-      <h3>341 diamantes</h3>
-      <p class="price">$4.650</p>
-    </div>
+<div class="product">
+<div class="gem">💎</div>
+<h3>110 diamantes</h3>
+<p class="price">$1.000</p>
+<button class="buy" onclick="elegir('Oferta: 110 diamantes - $1.000')">Elegir</button>
+</div>
 
-    <div class="product">
-      <div class="gem">💎</div>
-      <h3>572 diamantes</h3>
-      <p class="price">$7.100</p>
-    </div>
+<div class="product">
+<div class="gem">💎</div>
+<h3>341 diamantes</h3>
+<p class="price">$3.500</p>
+<button class="buy" onclick="elegir('Oferta: 341 diamantes - $3.500')">Elegir</button>
+</div>
 
-    <div class="product">
-      <div class="gem">💎</div>
-      <h3>1.060 diamantes</h3>
-      <p class="price">$12.500</p>
-    </div>
+<div class="product">
+<div class="gem">💎</div>
+<h3>572 diamantes</h3>
+<p class="price">$5.300</p>
+<button class="buy" onclick="elegir('Oferta: 572 diamantes - $5.300')">Elegir</button>
+</div>
 
-    <div class="product">
-      <div class="gem">💎</div>
-      <h3>2.398 diamantes</h3>
-      <p class="price">$23.800</p>
-    </div>
+<div class="product">
+<div class="gem">💎</div>
+<h3>1.060 diamantes</h3>
+<p class="price">$10.000</p>
+<button class="buy" onclick="elegir('Oferta: 1060 diamantes - $10.000')">Elegir</button>
+</div>
 
-    <div class="product">
-      <div class="gem">💎</div>
-      <h3>6.160 diamantes</h3>
-      <p class="price">$61.000</p>
-    </div>
+<div class="product">
+<div class="gem">💎</div>
+<h3>2.398 diamantes</h3>
+<p class="price">$19.000</p>
+<button class="buy" onclick="elegir('Oferta: 2398 diamantes - $19.000')">Elegir</button>
+</div>
 
-  </div>
+<div class="product">
+<div class="gem">💎</div>
+<h3>6.160 diamantes</h3>
+<p class="price">$47.000</p>
+<button class="buy" onclick="elegir('Oferta: 6160 diamantes - $47.000')">Elegir</button>
+</div>
 
-  <div class="note">
-    <h2>🎮 Datos del jugador</h2>
-    <label for="player">ID de Free Fire</label>
-    <input id="player" type="text"
-      placeholder="Ingresá tu ID de jugador">
-    <button onclick="alert('Esta función estará disponible próximamente 💗')">
-      CONTINUAR
-    </button>
-    <p>Las recargas estarán disponibles próximamente.</p>
-  </div>
+</div>
+</section>
+
+<section class="category">
+<h2>💗 DIAMANTES BONUS</h2>
+<p class="description">
+Sin verificar stock. La demora puede ser de 1 hora o más.
+</p>
+<div class="products">
+
+<div class="product">
+<div class="gem">💎</div>
+<h3>100 + 10</h3>
+<p class="price">$1.350</p>
+<button class="buy" onclick="elegir('Bonus: 100+10 - $1.350')">Elegir</button>
+</div>
+
+<div class="product">
+<div class="gem">💎</div>
+<h3>310 + 31</h3>
+<p class="price">$4.650</p>
+<button class="buy" onclick="elegir('Bonus: 310+31 - $4.650')">Elegir</button>
+</div>
+
+<div class="product">
+<div class="gem">💎</div>
+<h3>520 + 52</h3>
+<p class="price">$7.100</p>
+<button class="buy" onclick="elegir('Bonus: 520+52 - $7.100')">Elegir</button>
+</div>
+
+<div class="product">
+<div class="gem">💎</div>
+<h3>1.060 + 106</h3>
+<p class="price">$12.500</p>
+<button class="buy" onclick="elegir('Bonus: 1060+106 - $12.500')">Elegir</button>
+</div>
+
+<div class="product">
+<div class="gem">💎</div>
+<h3>2.180 + 218</h3>
+<p class="price">$23.800</p>
+<button class="buy" onclick="elegir('Bonus: 2180+218 - $23.800')">Elegir</button>
+</div>
+
+<div class="product">
+<div class="gem">💎</div>
+<h3>5.600 + 560</h3>
+<p class="price">$61.000</p>
+<button class="buy" onclick="elegir('Bonus: 5600+560 - $61.000')">Elegir</button>
+</div>
+
+</div>
+</section>
+
+<form onsubmit="return false">
+<h2>🎮 Datos del jugador</h2>
+<p id="seleccion">Primero elegí un paquete.</p>
+<label for="uid">ID de Free Fire</label>
+<input id="uid" type="text" placeholder="Ingresá tu ID">
+<button type="button" onclick="alert('Próximamente podrás continuar con tu compra 💗')">
+CONTINUAR
+</button>
+<p class="description">Todavía no se procesan compras reales.</p>
+</form>
 </main>
 
 <footer>
-  💗 Diamantes Mitsuri · Gracias por tu compra 💗
+💗 Diamantes Mitsuri · Gracias por confiar en mí 💗
 </footer>
 
+<script>
+function elegir(producto){
+document.getElementById('seleccion').textContent='Paquete elegido: '+producto;
+document.getElementById('uid').scrollIntoView({behavior:'smooth'});
+}
+</script>
 </body>
 </html>
